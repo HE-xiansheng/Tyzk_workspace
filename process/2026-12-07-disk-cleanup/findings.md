@@ -4,3 +4,11 @@
 - Orange Pi Ubuntu 解压镜像占用 9,181,339,648 字节，约 8.55 GiB。原始 `Orangepi5ultra_1.0.0_ubuntu_jammy_desktop_xfce_linux5.10.160.7z` 位于下载目录。
 - 从原始压缩包完整流式解码了 9,181,331,456 字节，逐字节比对确认与当前解压镜像一致。
 - 在既有过程文档中确认归档仓库为 `HE-xiansheng/Tyzk_workspace`，远端默认分支为 `main`。
+
+## 清理后复查
+
+- 常规缓存约 5.55 GiB，包括 VS Code C/C++、Firefox、Chrome、Edge、飞书及 pip 的缓存目录。
+- 下载目录里的 WPS、企业微信、两份钉钉和 Chrome 安装包约 2.33 GiB。经 dpkg 核对，系统已装同版本或更新版本。
+- 两个 WSL 安装包在下载目录和微信附件中各有一份。完整 SHA-256 一致，若分别保留一份，可回收约 1.39 GiB。WPS 安装包也有内容一致的微信附件副本，已计入上一项。
+- 三处地面站目录共 212 份预检日志，约 14.32 GiB。以最后修改时间为准，12 月 1 日前且未检测到被进程打开的 197 份约占 13.67 GiB。
+- 8 个已禁用的 Snap 修订版本约占 1.25 GiB，系统已归档 journal 约占 2.93 GiB。飞书客户端的 Service Worker 网页缓存约占 4.53 GiB。
